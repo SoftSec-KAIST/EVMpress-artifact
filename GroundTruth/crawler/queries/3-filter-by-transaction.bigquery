@@ -1,0 +1,6 @@
+# evm-3
+SELECT mydata2.address
+FROM `PROJECT.TABLE.evm-2` AS mydata2
+  JOIN `PROJECT.TABLE.data-transactions` AS transactions
+  ON transactions.to_address = mydata2.address
+GROUP BY mydata2.address

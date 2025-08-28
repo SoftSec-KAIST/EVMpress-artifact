@@ -1,0 +1,6 @@
+<0x3853682c>:['string private //slot(0x1)', 'local uint256 value=0x3f']
+<0x3fad9ae0>:['string private //slot(0x0)']
+<0xbedf0f4a>:['local uint256 value=0x2', 'local uint256 value=0x34', 'local uint256 value=0x8fc', 'storage(0x1)-write', 'constant variable (u)int/bytes32 0x1(m)', 'local struct1[uint]']
+<0xc76de3e9>:['local uint256 value=0x2', 'local uint256 value=0x34', 'constant variable (u)int/bytes32 0x1(m)', 'local struct1[uint]']
+<0xed8df164>:['local uint256 value=0x2', 'local uint256 value=0x34', 'storage(0x0)-write', 'storage(0x1)-write', 'constant variable (u)int/bytes32 0x1(m)', 'local struct1[uint]']
+Time Consumption: 1.150191 S

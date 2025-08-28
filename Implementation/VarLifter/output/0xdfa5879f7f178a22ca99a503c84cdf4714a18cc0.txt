@@ -1,0 +1,11 @@
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x0)']
+<0x27e235e3> ['mapping(address => (u)int256/bytes32) //slot(0x0)']
+<0xdd62ed3e> ['mapping(address => mapping(address => (u)int256/bytes32)) //slot(0x1)', 'mapping(address => mapping(address => (u)int256/bytes32)) //slot(0x1)']
+<0x18160ddd> uint256 //slot(0x2)
+<0x313ce567> uint256 //slot(0x5)
+<0x95d89b41>:['string private //slot(0x4)']
+<0xa9059cbb>:['Using State(0x0)']
+<0x6fdde03>:['string private //slot(0x3)']
+<0x95ea7b3>:['Using State(0x1)']
+<0x23b872dd>:['Using State(0x0)', 'Using State(0x1)']
+Time Consumption: 8.459424 S

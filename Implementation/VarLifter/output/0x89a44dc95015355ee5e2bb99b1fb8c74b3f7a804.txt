@@ -1,0 +1,26 @@
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x0)']
+<0x18160ddd> uint256 //slot(0x2)
+<0x8da5cb5b> address //slot(0x5)
+<0xbbc0c742> bool //slot(0x6)
+<0x2dc0562d> address //slot(0x6)
+<0xe2f45605> uint256 //slot(0x7)
+<0xc8c8ebe4> uint256 //slot(0x8)
+<0xf8b45b05> uint256 //slot(0x9)
+<0x47062402> uint256 //slot(0xa)
+<0x2b14ca56> uint256 //slot(0xb)
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x1)']
+<0xf6b20c3b>:['Using State(0x5)', 'storage(0xa)-write', 'storage(0xb)-write']
+<0xc0246668>:['Using State(0x5)', 'mapping(address => uint) private //slot(0xc)']
+<0xc9567bf9>:['Using State(0x5)', 'Using State(0x6)', 'storage(0x6)-write']
+<0x751039fc>:['Using State(0x5)', 'Using State(0x2)', 'storage(0x8)-write', 'storage(0x9)-write']
+<0x7571336a>:['Using State(0x5)', 'mapping(address => uint) private //slot(0xd)']
+<0x95d89b41>:['string private //slot(0x4)']
+<0xa9059cbb>:['Using State(0x5)', 'Using State(0x7)', 'Using State(0x6)', 'Using State(0x0)']
+<0x313ce567>:['constant variable (u)int/bytes32 0x12(m)']
+<0x49bd5a5e>:['constant variable (u)int/bytes32 0x1(m)']
+<0x715018a6>:['Using State(0x5)', 'storage(0x5)-write']
+<0x6fdde03>:['string private //slot(0x3)']
+<0x95ea7b3>:[]
+<0x1694505e>:['constant variable (u)int/bytes32 0x1(m)']
+<0x23b872dd>:['Using State(0x5)', 'Using State(0x7)', 'Using State(0x6)', 'Using State(0x0)', 'mapping(address => mapping(address => uint256)) //slot(0x1)']
+Time Consumption: 3.208698 S

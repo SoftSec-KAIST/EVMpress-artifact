@@ -1,0 +1,15 @@
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x0)']
+<0x6fdde03> ['string //slot(0x3)']
+<0x95d89b41> ['string //slot(0x4)']
+<0x313ce567> uint8 //slot(0x5)
+<0x902d55a5> uint256 //slot(0x6)
+<0x18160ddd> uint256 //slot(0x7)
+<0x99cdee0e> address //slot(0x8)
+missing slot(0x1)
+<0x95ea7b3>:[]
+<0x23b872dd>:['Using State(0x0)', 'mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0x66188463>:['mapping(address => mapping(address => uint256)) //slot(0x2)', 'mapping(address => mapping(address => uint256)) //slot(0x2)', 'mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0xa9059cbb>:['Using State(0x0)']
+<0xd73dd623>:['mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x2)']
+Time Consumption: 0.304569 S

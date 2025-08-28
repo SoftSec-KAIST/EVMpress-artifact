@@ -1,0 +1,15 @@
+<0x4f411f7b> address //slot(0x0)
+<0x18160ddd> uint256 //slot(0x1)
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x5)']
+<0x1ffc9a7> ['mapping(bytes4 => bool) //slot(0x8)']
+<0x95d89b41>:['string private //slot(0x4)', 'local uint256 value=0x2']
+<0xbeabacc8>:['Using State(0x0)']
+<0xc87b56dd>:['local uint256 value=0x2']
+<0xd0def521>:['Using State(0x0)', 'Using State(0x1)', 'mapping(uint256 => uint) private //slot(0x6)', 'local uint256 value=0x2', 'storage(0x1)-write']
+<0x6352211e>:[]
+<0x924cff6d>:['Using State(0x0)']
+<0x18e97fd1>:['Using State(0x0)', 'mapping((u)int/bytes32 => uint) private //slot(0x7)', 'local uint256 value=0x2']
+<0x21af8235>:['local uint256 value=0x2', 'storage(0x0)-write', 'storage(0x2)-write']
+<0x565974d3>:['string private //slot(0x2)', 'local uint256 value=0x2']
+<0x6fdde03>:['string private //slot(0x3)', 'local uint256 value=0x2']
+Time Consumption: 405.235807 S

@@ -1,0 +1,1 @@
+Error: cannot access local variable 'mapping_value_lifetime' where it is not associated with a value

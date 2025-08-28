@@ -1,0 +1,8 @@
+<0x5c60da1b> address //slot(0x0)
+<0x25313a2> address //slot(0x1)
+<0x6fde8202> address //slot(0x1)
+<0x3659cfe6>:['Using State(0x1)', 'storage(0x0)-write']
+<0x4555d5c9>:['constant variable (u)int/bytes32 0x2(m)']
+<0x4f1ef286>:['local uint256 value=0x24', 'storage(0x0)-write']
+<0xf1739cae>:['storage(0x1)-write']
+Time Consumption: 12.010144 S

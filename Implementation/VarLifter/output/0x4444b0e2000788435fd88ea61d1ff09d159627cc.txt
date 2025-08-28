@@ -1,0 +1,5 @@
+<0x715018a6>:['storage(0x0)-write']
+<0x77812831>:['local uint256 value=0x120']
+<0x8da5cb5b>:['storage(0x0)-write', 'constant variable (u)int/bytes32 0xffffffffffffffffffffffffffffffffffffffff(m)']
+<0xf2fde38b>:['storage(0x0)-write']
+Time Consumption: 5.387477 S

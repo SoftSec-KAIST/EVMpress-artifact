@@ -1,0 +1,5 @@
+<0x3018205f> address //slot(0x0)
+<0x188ec356>:['global variable: timestamp']
+<0x92eefe9b>:['Using State(0x0)', 'storage(0x0)-write']
+<0xdb0a087c>:['constant variable (u)int/bytes32 0x54696d6500000000000000000000000000000000000000000000000000000000(m)']
+Time Consumption: 23.700592 S

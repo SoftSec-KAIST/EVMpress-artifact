@@ -1,0 +1,8 @@
+uint256 slot(0x0)
+<0x1ffc9a7>:[]
+<0x13be74fd>:['mapping(address => uint) private //slot(0x1)', 'local uint256 value=0xe0', 'local uint256 value=0x80', 'local uint256 value=0xc0']
+<0x6af9c205>:['mapping(address => uint) private //slot(0x1)']
+<0x715018a6>:['storage(0x0)-write']
+<0x8da5cb5b>:['constant variable (u)int/bytes32 0x1(m)']
+<0xf2fde38b>:['storage(0x0)-write']
+Time Consumption: 0.687831 S

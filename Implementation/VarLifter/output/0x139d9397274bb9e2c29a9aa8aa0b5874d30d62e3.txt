@@ -1,0 +1,27 @@
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x0)']
+<0x18160ddd> uint256 //slot(0x1)
+<0x5d2035b> bool //slot(0x3)
+<0x8da5cb5b> address //slot(0x3)
+<0x5c975abb> bool //slot(0x4)
+<0xd991c58f> address //slot(0x4)
+<0x6fdde03>:['private string constant Uincode=0x426f75747350726f000000000000000000000000000000000000000000000000']
+<0x95ea7b3>:['Using State(0x4)', 'mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0x23b872dd>:['Using State(0x4)', 'Using State(0x0)', 'mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0x249bc291>:['Using State(0x3)', 'storage(0x4)-write']
+<0x27de1a4d>:['Using State(0x4)', 'Using State(0x3)', 'local uint256 value=0x24']
+<0x313ce567>:['local uint256 value=0x12', 'constant variable (u)int/bytes32 0xff(m)']
+<0x3f4ba83a>:['Using State(0x3)', 'storage(0x4)-write']
+<0x40c10f19>:['Using State(0x4)', 'Using State(0x3)', 'Using State(0x1)', 'Using State(0x0)', 'storage(0x3)-write', 'storage(0x1)-write']
+<0x54fd4d50>:['private string constant Uincode=0x312e300000000000000000000000000000000000000000000000000000000000']
+<0x66188463>:['Using State(0x4)']
+<0x7d64bcb4>:['storage(0x3)-write']
+<0x83197ef0>:[]
+<0x8456cb59>:['Using State(0x3)', 'storage(0x4)-write']
+<0x95d89b41>:['private string constant Uincode=0x424f555453000000000000000000000000000000000000000000000000000000']
+<0xa9059cbb>:['Using State(0x4)', 'Using State(0x0)']
+<0xd73dd623>:['Using State(0x4)', 'mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0xf190ac5f>:['Using State(0x4)', 'Using State(0x3)', 'local uint256 value=0x24']
+<0xf2fde38b>:['storage(0x3)-write']
+<0xf5074f41>:['Using State(0x3)']
+Time Consumption: 453.608510 S

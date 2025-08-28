@@ -1,0 +1,15 @@
+<0x6fdde03> ['string //slot(0x0)']
+<0x95d89b41> ['string //slot(0x1)']
+<0x313ce567> uint8 //slot(0x2)
+<0x18160ddd> uint256 //slot(0x6)
+<0x8da5cb5b> address //slot(0x8)
+<0x2d3e474a> address //slot(0x9)
+<0x6904c94d> address //slot(0xa)
+<0x6ad1fe02> address //slot(0xb)
+missing slot(0x3)
+missing slot(0x4)
+missing slot(0x5)
+<0x70a08231>:['mapping(address => uint) private //slot(0x7)', 'local uint256 value=0x7']
+<0xa9059cbb>:['mapping(address => uint) private //slot(0x7)', 'local uint256 value=0x7']
+<0x5a8749d>:['Using State(0x6)', 'mapping(address => uint) private //slot(0x7)', 'local uint256 value=0x7', 'storage(0x6)-write']
+Time Consumption: 0.875971 S

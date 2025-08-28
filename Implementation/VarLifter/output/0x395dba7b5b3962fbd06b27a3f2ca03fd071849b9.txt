@@ -1,0 +1,15 @@
+<0x18160ddd> uint256 //slot(0x1)
+missing slot(0x0)
+missing slot(0x2)
+<0x70a08231>:['mapping(address => uint) private //slot(0x3)', 'local uint256 value=0x3']
+<0x95d89b41>:['local struct2[uint]', 'private string constant Uincode=0x5354414359000000000000000000000000000000000000000000000000000000']
+<0xa9059cbb>:['mapping(address => uint) private //slot(0x3)', 'local uint256 value=0x3']
+<0xb09f1266>:['local struct2[uint]', 'private string constant Uincode=0x5354414359000000000000000000000000000000000000000000000000000000']
+<0xd28d8852>:['local struct2[uint]', 'private string constant Uincode=0x63686164732e7663000000000000000000000000000000000000000000000000']
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x4)']
+<0x6fdde03>:['local struct2[uint]', 'private string constant Uincode=0x63686164732e7663000000000000000000000000000000000000000000000000']
+<0x95ea7b3>:[]
+<0x23b872dd>:['mapping(address => uint) private //slot(0x3)', 'local uint256 value=0x3']
+<0x313ce567>:['constant variable (u)int/bytes32 0xc(m)']
+<0x32424aa3>:['constant variable (u)int/bytes32 0xc(m)']
+Time Consumption: 38.720037 S

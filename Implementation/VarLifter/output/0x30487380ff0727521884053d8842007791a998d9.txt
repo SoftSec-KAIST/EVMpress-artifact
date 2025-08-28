@@ -1,0 +1,37 @@
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x1)']
+<0x73688914> address //slot(0x3)
+<0xb174734c> address //slot(0x4)
+<0x52709725> address //slot(0x5)
+<0xab5366dd> address //slot(0x6)
+<0x760a81b6> ['mapping(address => bool) //slot(0x7)']
+<0x37034853> uint256 //slot(0x8)
+<0x461fc090> address[] //slot(0x8)
+<0x6fdde03> ['string //slot(0x9)']
+<0x95d89b41> ['string //slot(0xa)']
+<0x18160ddd> uint256 //slot(0xb)
+<0x313ce567> uint8 //slot(0xc)
+<0x54fd4d50> ['string //slot(0xd)']
+<0x8551a53> address //slot(0xe)
+<0x7e26639f> uint256 //slot(0xf)
+<0x518ab2a8> uint256 //slot(0x10)
+<0x6605ff66> uint256 //slot(0x11)
+<0xcf309012> bool //slot(0x12)
+missing slot(0x0)
+<0x95ea7b3>:[]
+<0x133f1389>:['Using State(0x3)']
+<0x173825d9>:['Using State(0x3)', 'Using State(0x7)']
+<0x23b872dd>:['Using State(0x12)', 'Using State(0x1)', 'mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0x2f54bf6e>:['Using State(0x3)']
+<0x42966c68>:['Using State(0xb)', 'Using State(0x1)', 'storage(0xb)-write']
+<0x45fd9e23>:['Using State(0x4)', 'Using State(0x3)', 'storage(0x4)-write', 'storage(0x3)-write']
+<0x6c197ff5>:['Using State(0x3)', 'Using State(0x10)', 'Using State(0xe)', 'Using State(0x11)', 'Using State(0x1)', 'storage(0x11)-write', 'storage(0x10)-write']
+<0x7065cb48>:['Using State(0x3)', 'Using State(0x8)', 'Using State(0x7)', 'storage(0x8)-write']
+<0x7c9473f6>:['Using State(0x3)', 'Using State(0x10)', 'Using State(0xe)', 'Using State(0x11)', 'Using State(0x1)', 'storage(0x11)-write', 'storage(0x10)-write']
+<0xa69df4b5>:['Using State(0x3)', 'storage(0x12)-write', 'bool internal //slot(0x12)']
+<0xa75343bf>:['Using State(0x6)', 'Using State(0x5)', 'storage(0x6)-write', 'storage(0x5)-write']
+<0xa9059cbb>:['Using State(0x12)', 'Using State(0x1)']
+<0xcd3a376a>:['Using State(0x3)', 'Using State(0xe)', 'Using State(0x1)', 'storage(0xe)-write']
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0xe2b375a9>:['Using State(0x5)', 'Using State(0x6)', 'storage(0x6)-write']
+<0xe982d5a9>:['Using State(0x3)', 'Using State(0x4)', 'storage(0x4)-write']
+Time Consumption: 293.575016 S

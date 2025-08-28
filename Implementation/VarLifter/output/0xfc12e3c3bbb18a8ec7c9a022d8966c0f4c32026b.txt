@@ -1,0 +1,4 @@
+<0x472f549> bool //slot(0x0)
+<0x12065fe0>:[]
+<0x3ccfd60b>:['Using State(0x0)', 'local uint256 value=0x8fc']
+Time Consumption: 4.529932 S

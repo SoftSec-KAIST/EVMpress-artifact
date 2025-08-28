@@ -1,0 +1,9 @@
+<0x8da5cb5b> address //slot(0x0)
+<0x89e99a3b> ['mapping(address => uint24) //slot(0x1)']
+<0xe1758bd8>:['constant variable (u)int/bytes32 0x1(m)']
+<0xe9b88353>:['Using State(0x1)', 'local uint256 value=0xffffff', 'local uint256 value=0x24', 'local uint256 value=0x44', 'local uint256 value=0x64', 'local uint256 value=0x95ea7b3', 'local uint256 value=0x80', 'local uint256 value=0xc0', 'local uint256 value=0xe0', 'local uint256 value=0x84', 'local uint256 value=0xa4', 'local uint256 value=0xc4', 'local uint256 value=0xe4', 'local uint256 value=0x104', 'local uint256 value=0x8fc', 'global variable: timestamp']
+<0xf0b20dcd>:['Using State(0x0)', 'Using State(0x1)', 'local uint256 value=0xffffff', 'constant variable (u)int/bytes32 0xffffff(m)']
+<0xf2fde38b>:['Using State(0x0)', 'storage(0x0)-write']
+<0x5fafa589>:['constant variable (u)int/bytes32 0x1(m)']
+<0x715018a6>:['Using State(0x0)', 'storage(0x0)-write']
+Time Consumption: 16.986499 S

@@ -1,0 +1,21 @@
+<0x8da5cb5b> address //slot(0x5)
+<0x16f0115b> address //slot(0x7)
+uint256 slot(0x2)
+uint256 slot(0x6)
+<0xa457c2d7>:['mapping(address => mapping(address => uint256)) //slot(0x1)']
+<0xa9059cbb>:['mapping(address => uint) private //slot(0x0)']
+<0xdd62ed3e>:[]
+<0xf2fde38b>:['storage(0x5)-write']
+<0xf8b45b05>:['local uint256 value=0x3c', 'global variable: timestamp', 'global variable: timestamp', 'global variable: timestamp', 'global variable: timestamp', 'global variable: timestamp', 'global variable: timestamp', 'constant variable (u)int/bytes32 0x3c(m)']
+<0x715018a6>:['storage(0x5)-write']
+<0x75a50dae>:['constant variable (u)int/bytes32 0xde0b6b3a7640000(m)']
+<0x95d89b41>:['string private //slot(0x4)', 'local uint256 value=0x2']
+<0x23b872dd>:['mapping(address => uint) private //slot(0x0)', 'mapping(address => mapping(address => uint256)) //slot(0x1)']
+<0x313ce567>:['local uint256 value=0x9', 'constant variable (u)int/bytes32 0xff(m)']
+<0x39509351>:['mapping(address => mapping(address => uint256)) //slot(0x1)']
+<0x6b0ec5b6>:['Using State(0x5)', 'Using State(0x7)', 'storage(0x6)-write', 'storage(0x7)-write', 'global variable: timestamp', 'global variable: timestamp']
+<0x70a08231>:['mapping(address => uint) private //slot(0x0)']
+<0x6fdde03>:['string private //slot(0x3)', 'local uint256 value=0x2']
+<0x95ea7b3>:[]
+<0x18160ddd>:[]
+Time Consumption: 361.675733 S

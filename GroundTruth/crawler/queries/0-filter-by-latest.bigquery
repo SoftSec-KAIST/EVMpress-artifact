@@ -1,0 +1,4 @@
+# evm-0
+SELECT address, max(block_timestamp) as block_timestamp
+FROM `PROJECT.TABLE.data-contracts`
+GROUP BY address

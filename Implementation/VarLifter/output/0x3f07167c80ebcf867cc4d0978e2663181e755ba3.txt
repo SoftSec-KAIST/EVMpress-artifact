@@ -1,0 +1,11 @@
+<0x84e91ea> address //slot(0x0)
+<0x8da5cb5b> address //slot(0x1)
+uint256 slot(0x3)
+<0x44a432df>:['Using State(0x0)', 'uint private //slot(0x2)', 'uint private //slot(0x4)', 'storage(0x2)-write', 'storage(0x4)-write', 'global variable: timestamp']
+<0x7974f8fe>:['Using State(0x1)', 'storage(0x3)-write']
+<0xa6f9dae1>:['storage(0x1)-write']
+<0xdc64502d>:[]
+<0xe549095>:[]
+<0xe620e23>:[]
+<0x16aeb50f>:['Using State(0x0)', 'uint private //slot(0x2)', 'local uint256 value=0xed4e00', 'storage(0x2)-write', 'storage(0x3)-write', 'global variable: timestamp', 'global variable: timestamp', 'global variable: timestamp']
+Time Consumption: 0.308535 S

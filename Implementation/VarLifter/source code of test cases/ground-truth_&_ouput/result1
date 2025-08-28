@@ -1,0 +1,51 @@
+1_output.txt - Precision (Type): 1.00, Recall (Type): 1.00
+1_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+1_output.txt - Time: 69.95 S
+2_output.txt - Precision (Type): 0.92, Recall (Type): 0.92
+2_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+2_output.txt - Time: 283.57 S
+3_output.txt - Precision (Type): 1.00, Recall (Type): 1.00
+3_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+3_output.txt - Time: 16.83 S
+4_output.txt - Precision (Type): 0.85, Recall (Type): 0.85
+4_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+4_output.txt - Time: 6.15 S
+5_output.txt - Precision (Type): 0.87, Recall (Type): 0.87
+5_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+5_output.txt - Time: 5.23 S
+6_output.txt - Precision (Type): 1.00, Recall (Type): 1.00
+6_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+6_output.txt - Time: 2.71 S
+7_output.txt - Precision (Type): 1.00, Recall (Type): 1.00
+7_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+7_output.txt - Time: 4.53 S
+8_output.txt - Precision (Type): 1.00, Recall (Type): 1.00
+8_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+8_output.txt - Time: 0.32 S
+9_output.txt - Precision (Type): 0.79, Recall (Type): 0.79
+9_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+9_output.txt - Time: 175.52 S
+10_output.txt - Precision (Type): 1.00, Recall (Type): 1.00
+10_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+10_output.txt - Time: 1.55 S
+11_output.txt - Precision (Type): 0.88, Recall (Type): 0.88
+11_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+11_output.txt - Time: 8.14 S
+12_output.txt - Precision (Type): 0.92, Recall (Type): 0.92
+12_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+12_output.txt - Time: 1.03 S
+13_output.txt - Precision (Type): 1.00, Recall (Type): 1.00
+13_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+13_output.txt - Time: 0.78 S
+14_output.txt - Precision (Type): 1.00, Recall (Type): 1.00
+14_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+14_output.txt - Time: 0.14 S
+15_output.txt - Precision (Type): 1.00, Recall (Type): 1.00
+15_output.txt - Precision (Var): 1.00, Recall (Var): 1.00
+15_output.txt - Time: 0.04 S
+
+Average Precision (Type): 0.95
+Average Recall (Type): 0.95
+Average Precision (Var): 1.00
+Average Recall (Var): 1.00
+Average Time: 38.43 S

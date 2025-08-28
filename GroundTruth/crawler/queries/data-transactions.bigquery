@@ -1,0 +1,4 @@
+# data-transactions
+SELECT to_address
+FROM `bigquery-public-data.crypto_ethereum.transactions` AS transactions
+GROUP BY to_address

@@ -1,0 +1,4 @@
+# evm-5
+SELECT string_agg(address) as address_list, bytecode
+FROM `PROJECT.TABLE.evm-4`
+GROUP BY bytecode

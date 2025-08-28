@@ -1,0 +1,4 @@
+# evm-2
+SELECT mydata1.address, mydata1.block_timestamp, mydata1.bytecode
+FROM `PROJECT.TABLE.evm-1` AS mydata1
+WHERE length(mydata1.bytecode) > 2

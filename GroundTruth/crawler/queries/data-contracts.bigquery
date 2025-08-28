@@ -1,0 +1,3 @@
+# data-contracts
+SELECT address, block_timestamp, bytecode
+FROM `bigquery-public-data.crypto_ethereum.contracts`

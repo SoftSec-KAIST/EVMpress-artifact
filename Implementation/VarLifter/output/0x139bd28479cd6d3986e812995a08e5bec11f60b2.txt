@@ -1,0 +1,35 @@
+<0x8da5cb5b> address //slot(0x0)
+<0xbfd79284> ['mapping(address => bool) //slot(0x10)']
+<0x7f2feddc> ['mapping(address => (u)int256/bytes32) //slot(0x11)']
+<0x1694505e> address //slot(0x14)
+<0x49bd5a5e> address //slot(0x15)
+<0x7d1db4a5> uint256 //slot(0x16)
+<0x8f9a55c0> uint256 //slot(0x17)
+<0x2fd689e3> uint256 //slot(0x18)
+uint256 slot(0x1)
+missing slot(0x3)
+uint256 slot(0x6)
+uint256 slot(0x7)
+uint256 slot(0x8)
+uint256 slot(0x9)
+uint256 slot(0xa)
+uint256 slot(0xb)
+uint256 slot(0xc)
+uint256 slot(0xd)
+uint256 slot(0xe)
+uint256 slot(0xf)
+missing slot(0x12)
+uint256 slot(0x13)
+<0x95d89b41>:['local struct2[uint, uint]', 'private string constant Uincode=0x52656465656d']
+<0xa2a957bb>:['Using State(0x0)', 'local uint256 value=0x80', 'storage(0x8)-write', 'storage(0xa)-write', 'storage(0x9)-write', 'storage(0xb)-write']
+<0xa9059cbb>:['Using State(0x0)', 'Using State(0x15)', 'mapping(address => uint) private //slot(0x5)', 'mapping(address => uint) private //slot(0x2)', 'local uint256 value=0x64', 'storage(0x6)-write', 'storage(0x7)-write', 'constant variable (u)int/bytes32 0x64(m)', 'local struct2[uint, uint]']
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x4)']
+<0x715018a6>:['storage(0x0)-write']
+<0x8f70ccf7>:['Using State(0x0)', 'Using State(0x15)', 'storage(0x15)-write']
+<0x23b872dd>:['Using State(0x0)', 'Using State(0x15)', 'mapping(address => uint) private //slot(0x5)', 'mapping(address => uint) private //slot(0x2)', 'mapping(address => mapping(address => uint256)) //slot(0x4)', 'local uint256 value=0x64', 'storage(0x6)-write', 'storage(0x7)-write', 'constant variable (u)int/bytes32 0x64(m)', 'local struct2[uint, uint]']
+<0x313ce567>:['constant variable (u)int/bytes32 0x9(m)']
+<0x70a08231>:['mapping(address => uint) private //slot(0x2)', 'constant variable (u)int/bytes32 0x38d7ea4c68000(m)', 'local struct2[uint, uint]']
+<0x6fdde03>:['local struct2[uint, uint]', 'private string constant Uincode=0x52656465656d']
+<0x95ea7b3>:[]
+<0x18160ddd>:['constant variable (u)int/bytes32 0x38d7ea4c68000(m)']
+Time Consumption: 146.715663 S

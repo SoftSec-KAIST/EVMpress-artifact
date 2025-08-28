@@ -1,0 +1,21 @@
+<0x4efb023e> uint16 //slot(0x0)
+<0x8da5cb5b> address //slot(0x0)
+<0x14d0f1ba> ['mapping(address => bool) //slot(0x1)']
+<0xd668818> address //slot(0x2)
+<0xee4e4416> bool //slot(0x2)
+<0x78b475a8> ['mapping(uint8 => uint32) //slot(0x3)']
+<0xdd321018> uint256 //slot(0x4)
+<0xc9b016c> uint256 //slot(0x5)
+<0x1b44a5ef>:['Using State(0x0)', 'Using State(0x2)', 'Using State(0x5)', 'Using State(0x4)', 'local uint256 value=0x80', 'local uint256 value=0xc0', 'local uint256 value=0xe0', 'local uint256 value=0x24']
+<0x1e34c585>:['Using State(0x0)', 'storage(0x4)-write', 'storage(0x5)-write']
+<0x326a7d77>:['local uint256 value=0xfe', 'constant variable (u)int/bytes32 0xff(m)']
+<0x33ced321>:['Using State(0x0)', 'local uint256 value=0x64']
+<0x48ef5aa8>:['Using State(0x0)', 'Using State(0x2)', 'storage(0x2)-write', 'bool internal //slot(0x2)']
+<0x5477e571>:['Using State(0x0)', 'Using State(0x2)', 'local uint256 value=0x80', 'local uint256 value=0xc0', 'local uint256 value=0xe0', 'local uint256 value=0x24', 'local uint256 value=0x12c', 'local uint256 value=0x136', 'local uint256 value=0x140', 'local uint256 value=0x14a', 'local uint256 value=0x154', 'local uint256 value=0x15e', 'local uint256 value=0x3', 'local uint256 value=0x44', 'local uint256 value=0x64', 'local uint256 value=0xfe', 'local uint256 value=0x84']
+<0x6c81fd6d>:['Using State(0x0)', 'Using State(0x1)']
+<0x75f890ab>:['Using State(0x0)', 'Using State(0x2)', 'storage(0x2)-write']
+<0xaec1ee7b>:['constant variable (u)int/bytes32 0xff(m)']
+<0xb2cad9b7>:['constant variable (u)int/bytes32 0xff(m)']
+<0xb85d6275>:['Using State(0x0)', 'Using State(0x1)']
+<0xf2853292>:['Using State(0x0)']
+Time Consumption: 37.320791 S

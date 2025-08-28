@@ -1,0 +1,11 @@
+<0x6c1fa51> uint256 //slot(0x1)
+<0x3f560c48> uint256 //slot(0x2)
+<0x26bcba7b> uint256 //slot(0x3)
+<0x9a405f61> bool //slot(0x4)
+uint256 slot(0x0)
+<0x78a30e0b>:['Using State(0x3)']
+<0x8da5cb5b>:['constant variable (u)int/bytes32 0x1(m)']
+<0xcc8869b0>:['Using State(0x1)', 'Using State(0x4)', 'local uint256 value=0x24', 'local uint256 value=0x44', 'storage(0x4)-write', 'bool internal //slot(0x4)', 'global variable: timestamp']
+<0x32a599a>:['storage(0x2)-write', 'storage(0x3)-write', 'storage(0x1)-write', 'storage(0x4)-write', 'bool internal //slot(0x4)', 'global variable: timestamp', 'global variable: timestamp', 'global variable: timestamp', 'global variable: timestamp', 'global variable: timestamp']
+<0x364333f4>:['local uint256 value=0x8fc']
+Time Consumption: 65.963023 S

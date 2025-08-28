@@ -1,0 +1,10 @@
+<0xb8f77005> uint256 //slot(0x0)
+<0x2d95663b> uint256 //slot(0x1)
+<0x59f8b16>:['constant variable (u)int/bytes32 0x6e(m)']
+<0x537fbc09>:['constant variable (u)int/bytes32 0x1(m)']
+<0x94f649dd>:['Using State(0x1)']
+<0x9f9fb968>:['Using State(0x0)', 'Using State(0x1)', 'local uint256 value=0x2']
+<0xabce62a8>:['constant variable (u)int/bytes32 0x1(m)']
+<0xbc6aae8a>:['constant variable (u)int/bytes32 0x1(m)']
+<0xc67f7df5>:['Using State(0x1)', 'constant variable (u)int/bytes32 0x0(m)']
+Time Consumption: 0.309162 S

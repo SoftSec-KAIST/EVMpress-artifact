@@ -1,0 +1,14 @@
+<0xbe4e532e> address //slot(0x1)
+<0x27c8f835> address //slot(0x2)
+missing slot(0x0)
+<0x70a08231>:['mapping(address => uint) private //slot(0x3)', 'local uint256 value=0x3']
+<0x79c76e1a>:['Using State(0x1)', 'local uint256 value=0x8fc']
+<0x95d89b41>:['local struct2[uint]', 'private string constant Uincode=0x5741524e00000000000000000000000000000000000000000000000000000000']
+<0xa9059cbb>:['mapping(address => uint) private //slot(0x3)', 'local uint256 value=0x3']
+<0xdd62ed3e>:[]
+<0x6fdde03>:['local struct2[uint]', 'private string constant Uincode=0x5741524e494e4700000000000000000000000000000000000000000000000000']
+<0x95ea7b3>:[]
+<0x18160ddd>:[]
+<0x23b872dd>:['Using State(0x1)', 'mapping(address => mapping(address => uint256)) //slot(0x4)', 'local uint256 value=0x3']
+<0x313ce567>:['local uint256 value=0x9', 'constant variable (u)int/bytes32 0xff(m)']
+Time Consumption: 92.270906 S

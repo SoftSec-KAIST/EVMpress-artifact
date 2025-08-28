@@ -1,0 +1,13 @@
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x0)']
+<0x18160ddd> uint256 //slot(0x1)
+<0x6fdde03>:['private string constant Uincode=0x45786368616e676561626c65204772616d204571756976616c656e7400000000']
+<0x95ea7b3>:[]
+<0x23b872dd>:['Using State(0x0)', 'mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0x2ff2e9dc>:['constant variable (u)int/bytes32 0x6342fd08f00f637800000(m)']
+<0x313ce567>:['local uint256 value=0x12', 'constant variable (u)int/bytes32 0xff(m)']
+<0x66188463>:['mapping(address => mapping(address => uint256)) //slot(0x2)', 'mapping(address => mapping(address => uint256)) //slot(0x2)', 'mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0x95d89b41>:['private string constant Uincode=0x5847450000000000000000000000000000000000000000000000000000000000']
+<0xa9059cbb>:['Using State(0x0)']
+<0xd73dd623>:['mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x2)']
+Time Consumption: 0.511287 S

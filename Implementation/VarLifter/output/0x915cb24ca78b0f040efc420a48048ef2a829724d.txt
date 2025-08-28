@@ -1,0 +1,8 @@
+<0x8da5cb5b> address //slot(0x0)
+<0x6fdde03> ['string //slot(0x1)']
+<0x95d89b41> ['string //slot(0x2)']
+<0x313ce567> uint256 //slot(0x3)
+<0x18160ddd> uint256 //slot(0x4)
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x5)']
+<0xa9059cbb>:['Using State(0x5)', 'local uint256 value=0x5']
+Time Consumption: 1.841942 S

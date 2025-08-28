@@ -1,0 +1,30 @@
+<0x751039fc> address //slot(0x0)
+<0x7d1db4a5> uint256 //slot(0x9)
+<0x8f9a55c0> uint256 //slot(0xa)
+<0xfaee56f> uint256 //slot(0xd)
+<0xbf474bed> uint256 //slot(0xe)
+<0xc876d0b9> bool //slot(0xf)
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x11)']
+uint256 slot(0x1)
+missing slot(0x2)
+missing slot(0x3)
+missing slot(0x4)
+uint256 slot(0x5)
+uint256 slot(0x6)
+uint256 slot(0x7)
+uint256 slot(0x8)
+uint256 slot(0xb)
+uint256 slot(0xc)
+<0xa9059cbb>:['Using State(0x0)', 'Using State(0x11)', 'local struct2[uint, bool]']
+<0xc9567bf9>:['Using State(0x11)', 'local uint256 value=0x10000', 'local uint256 value=0x9', 'local uint256 value=0xa', 'local uint256 value=0xf4240', 'local uint256 value=0x24', 'local uint256 value=0x44', 'local uint256 value=0x64', 'local uint256 value=0x84', 'local uint256 value=0xa4', 'local uint256 value=0xc4', 'local uint256 value=0x95ea7b3', 'storage(0xb)-write', 'storage(0xc)-write', 'storage(0xf)-write', 'global variable: timestamp', 'constant variable (u)int/bytes32 0xf4240(m)']
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x10)']
+<0x8da5cb5b>:['Using State(0x0)', 'constant variable (u)int/bytes32 0x1(m)']
+<0x95d89b41>:['local struct2[uint, uint]', 'private string constant Uincode=0x2c29b0b332b6b7b7b7']
+<0x23b872dd>:['Using State(0x0)', 'Using State(0x11)', 'mapping(address => mapping(address => uint256)) //slot(0x10)', 'local struct2[uint, uint]']
+<0x313ce567>:['constant variable (u)int/bytes32 0x9(m)']
+<0x51bc3c85>:['Using State(0xf)', 'Using State(0x11)', 'local uint256 value=0x1000000']
+<0x715018a6>:['storage(0x0)-write']
+<0x6fdde03>:['local struct2[uint, uint]', 'private string constant Uincode=0x2c1029a0a322a6a7a7a7']
+<0x95ea7b3>:[]
+<0x18160ddd>:['local uint256 value=0x9', 'local uint256 value=0xa', 'local uint256 value=0xf4240', 'constant variable (u)int/bytes32 0xf4240(m)']
+Time Consumption: 53.524881 S

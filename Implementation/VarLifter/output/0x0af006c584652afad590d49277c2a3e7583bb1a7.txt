@@ -1,0 +1,23 @@
+<0x7dfeff7e> ['mapping(address => bool) //slot(0x2)']
+<0x1e15ccc3> ['mapping(address => bool) //slot(0x3)']
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x4)']
+<0x18160ddd> uint256 //slot(0xb)
+uint256 slot(0x1)
+missing slot(0x0)
+missing slot(0x5)
+uint256 slot(0x7)
+uint256 slot(0xa)
+uint256 slot(0xc)
+uint256 slot(0xe)
+<0x95d89b41>:['string private //slot(0x9)']
+<0xa457c2d7>:['Using State(0x2)', 'Using State(0x4)', 'mapping(address => mapping(address => uint256)) //slot(0x6)', 'local uint256 value=0x1000000', 'local uint256 value=0xffff', 'local uint256 value=0xc8', 'storage(0xf)-write', 'bool internal //slot(0xf)', 'bool internal //slot(0xf)', 'global variable: timestamp', 'local struct1[uint]']
+<0xa9059cbb>:['Using State(0x2)', 'Using State(0x4)', 'uint private //slot(0xd)', 'local uint256 value=0x10000', 'storage(0xf)-write', 'storage(0xc)-write', 'storage(0x7)-write']
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x6)']
+<0x715018a6>:['storage(0x1)-write']
+<0x8da5cb5b>:['constant variable (u)int/bytes32 0x1(m)']
+<0x23b872dd>:['Using State(0x2)', 'Using State(0x4)', 'uint private //slot(0xd)', 'mapping(address => mapping(address => uint256)) //slot(0x6)', 'local uint256 value=0x10000', 'local uint256 value=0x1000000', 'local uint256 value=0xffff', 'local uint256 value=0xc8', 'storage(0xf)-write', 'storage(0xc)-write', 'storage(0x7)-write', 'global variable: timestamp', 'local struct1[uint]']
+<0x313ce567>:['constant variable (u)int/bytes32 0x12(m)']
+<0x39509351>:['Using State(0x2)', 'Using State(0x4)', 'mapping(address => mapping(address => uint256)) //slot(0x6)', 'local uint256 value=0x1000000', 'local uint256 value=0xffff', 'local uint256 value=0xc8', 'storage(0xf)-write', 'bool internal //slot(0xf)', 'bool internal //slot(0xf)', 'global variable: timestamp', 'local struct1[uint]']
+<0x6fdde03>:['string private //slot(0x8)']
+<0x95ea7b3>:['Using State(0x2)', 'Using State(0x4)', 'local uint256 value=0x1000000', 'local uint256 value=0xffff', 'local uint256 value=0xc8', 'storage(0xf)-write', 'bool internal //slot(0xf)', 'bool internal //slot(0xf)', 'global variable: timestamp', 'local struct1[uint]']
+Time Consumption: 171.634030 S

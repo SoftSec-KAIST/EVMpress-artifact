@@ -1,0 +1,17 @@
+<0x8da5cb5b> address //slot(0x0)
+<0xa89ae4ba> address //slot(0x1)
+<0x5c975abb> bool //slot(0x1)
+<0x3ee22fcd> ['mapping(address => (u)int256/bytes32) //slot(0x2)']
+<0xa386203e> bool //slot(0x3)
+<0xab560e7b>:['Using State(0x1)', 'local uint256 value=0x3f', 'local uint256 value=0x80']
+<0xf2fde38b>:['Using State(0x0)', 'storage(0x0)-write']
+<0xf3b1863f>:['Using State(0x0)', 'Using State(0x3)', 'storage(0x3)-write']
+<0x6df63ae7>:['Using State(0x1)', 'Using State(0x2)', 'local uint256 value=0x3f', 'local uint256 value=0xc0', 'local uint256 value=0x80', 'local uint256 value=0x14', 'local uint256 value=0x3c', 'local uint256 value=0x5c', 'local uint256 value=0x41', 'local uint256 value=0x2', 'local uint256 value=0x3', 'local struct2[uint, uint]']
+<0x715018a6>:['Using State(0x0)', 'storage(0x0)-write']
+<0x39df43ff>:['Using State(0x0)']
+<0x4c69c00f>:['Using State(0x0)', 'Using State(0x1)', 'storage(0x1)-write']
+<0x5142002>:['constant variable (u)int/bytes32 0x1(m)']
+<0x23b04b17>:['Using State(0x0)', 'Using State(0x2)']
+<0x3349415f>:['Using State(0x3)', 'Using State(0x2)']
+<0x36566f06>:['Using State(0x0)', 'Using State(0x1)', 'storage(0x1)-write']
+Time Consumption: 381.254416 S

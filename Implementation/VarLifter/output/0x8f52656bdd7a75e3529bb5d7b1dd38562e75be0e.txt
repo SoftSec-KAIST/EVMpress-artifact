@@ -1,0 +1,23 @@
+uint256 slot(0x1)
+uint256 slot(0x0)
+missing slot(0x3)
+missing slot(0x5)
+<0x95d89b41>:['local uint256 value=0x504f47', 'local struct2[uint, uint]', 'private string constant Uincode=0x504f47']
+<0xa9059cbb>:['mapping(address => uint) private //slot(0x2)', 'local uint256 value=0x64', 'storage(0xb)-write', 'storage(0xa)-write', 'storage(0x8)-write', 'storage(0x9)-write', 'constant variable (u)int/bytes32 0x64(m)', 'local struct2[uint, uint]']
+<0xc3c8cd80>:['mapping(address => uint) private //slot(0x2)', 'mapping(address => mapping(address => uint256)) //slot(0x4)', 'local uint256 value=0xc0', 'local uint256 value=0x80', 'storage(0x11)-write', 'global variable: timestamp', 'constant variable (u)int/bytes32 0x2386f26fc10000(m)', 'local struct2[uint, uint]']
+<0xc9567bf9>:['mapping(address => uint) private //slot(0x2)', 'local uint256 value=0x24', 'local uint256 value=0x44', 'local uint256 value=0x64', 'local uint256 value=0x84', 'local uint256 value=0xa4', 'local uint256 value=0xc4', 'local uint256 value=0x1010001', 'local uint256 value=0x95ea7b3', 'storage(0x10)-write', 'storage(0x11)-write', 'global variable: timestamp', 'constant variable (u)int/bytes32 0x2386f26fc10000(m)', 'local struct2[uint, uint]']
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x4)']
+<0x70a08231>:['mapping(address => uint) private //slot(0x2)', 'constant variable (u)int/bytes32 0x2386f26fc10000(m)', 'local struct2[uint, uint]']
+<0x715018a6>:['storage(0x0)-write']
+<0x751039fc>:['storage(0x13)-write', 'storage(0x12)-write']
+<0x8da5cb5b>:['constant variable (u)int/bytes32 0x1(m)']
+<0x23b872dd>:['mapping(address => uint) private //slot(0x2)', 'mapping(address => mapping(address => uint256)) //slot(0x4)', 'local uint256 value=0x64', 'storage(0xb)-write', 'storage(0xa)-write', 'storage(0x8)-write', 'storage(0x9)-write', 'constant variable (u)int/bytes32 0x64(m)', 'local struct2[uint, uint]']
+<0x273123b7>:['mapping(address => uint) private //slot(0x6)']
+<0x313ce567>:['constant variable (u)int/bytes32 0x8(m)']
+<0x5932ead1>:['storage(0x11)-write']
+<0x6fc3eaec>:['local uint256 value=0x8fc']
+<0x6fdde03>:['local struct2[uint, uint]', 'private string constant Uincode=0x506f67676c65']
+<0x95ea7b3>:[]
+<0x18160ddd>:['constant variable (u)int/bytes32 0x2386f26fc10000(m)']
+<0x21bbcbb1>:['local uint256 value=0x3f']
+Time Consumption: 379.004666 S

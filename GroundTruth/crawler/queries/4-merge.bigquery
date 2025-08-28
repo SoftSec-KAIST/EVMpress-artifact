@@ -1,0 +1,5 @@
+# evm-4
+SELECT mydata2.address, mydata2.block_timestamp, mydata2.bytecode
+FROM `PROJECT.TABLE.evm-2` as mydata2
+  JOIN `PROJECT.TABLE.evm-3` as mydata3
+  ON mydata2.address = mydata3.address

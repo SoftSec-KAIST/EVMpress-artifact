@@ -1,0 +1,11 @@
+# evm-1
+WITH RankedRows AS (
+  SELECT contracts.address, contracts.block_timestamp, contracts.bytecode,
+        ROW_NUMBER() OVER (PARTITION BY contracts.address, contracts.block_timestamp ORDER BY contracts.bytecode DESC) as rn 
+  FROM `PROJECT.TABLE.data-contracts` AS contracts
+    INNER JOIN `PROJECT.TABLE.evm-0` AS mydata0
+    ON contracts.address = mydata0.address AND contracts.block_timestamp = mydata0.block_timestamp
+)
+SELECT address, block_timestamp, bytecode
+FROM RankedRows
+WHERE block_timestamp < timestamp('2025-01-01') AND rn = 1

@@ -1,0 +1,13 @@
+uint256 slot(0x1)
+uint256 slot(0x2)
+uint256 slot(0x3)
+<0x839006f2>:['local uint256 value=0x24', 'local uint256 value=0x44']
+<0x8c3fd1db>:['storage(0x1)-write', 'storage(0x2)-write']
+<0xbd8aa780>:['local uint256 value=0x3f']
+<0xc23697a8>:['mapping(address => uint) private //slot(0x4)', 'constant variable (u)int/bytes32 0x0(m)']
+<0xd826f88f>:['storage(0x1)-write', 'storage(0x2)-write', 'storage(0x0)-write', 'bool internal //slot(0x0)']
+<0x41f173f>:['local uint256 value=0x3f']
+<0x1dc437b1>:['local uint256 value=0x95ea7b3', 'local uint256 value=0x24', 'local uint256 value=0x44', 'local uint256 value=0xc0', 'local uint256 value=0x80', 'local uint256 value=0x8fc', 'global variable: timestamp']
+<0x4df68ada>:['storage(0x0)-write', 'bool internal //slot(0x0)']
+<0x7f92c8a6>:['local uint256 value=0xa', 'local uint256 value=0x24', 'local uint256 value=0x44', 'local uint256 value=0x64', 'local uint256 value=0x95ea7b3', 'local uint256 value=0xc0', 'local uint256 value=0x80', 'local uint256 value=0x8fc', 'global variable: timestamp']
+Time Consumption: 18.959618 S

@@ -1,0 +1,19 @@
+<0x70a08231> ['mapping(address => (u)int256/bytes32) //slot(0x1)']
+<0x18160ddd> uint256 //slot(0x3)
+<0x6fdde03> ['string //slot(0x4)']
+<0x95d89b41> ['string //slot(0x5)']
+<0x5aa6e675> address //slot(0x6)
+<0x313ce567> uint8 //slot(0x6)
+<0xf46eccc4> ['mapping(address => bool) //slot(0x7)']
+missing slot(0x0)
+<0xa457c2d7>:['mapping(address => mapping(address => uint256)) //slot(0x2)', 'local uint256 value=0x2', 'local struct3[uint, bool]']
+<0xa9059cbb>:['Using State(0x1)', 'local uint256 value=0x24', 'local struct3[uint, uint, bool]']
+<0xab033ea9>:['Using State(0x6)', 'storage(0x6)-write']
+<0xdd62ed3e>:['mapping(address => mapping(address => uint256)) //slot(0x2)']
+<0x983b2d56>:['Using State(0x6)', 'Using State(0x7)']
+<0x3092afd5>:['Using State(0x6)', 'Using State(0x7)']
+<0x39509351>:['mapping(address => mapping(address => uint256)) //slot(0x2)', 'local uint256 value=0x2']
+<0x40c10f19>:['Using State(0x3)', 'Using State(0x1)', 'storage(0x3)-write']
+<0x95ea7b3>:[]
+<0x23b872dd>:['Using State(0x1)', 'mapping(address => uint) private //slot(0x2)', 'mapping(address => mapping(address => uint256)) //slot(0x2)', 'local uint256 value=0x24', 'local struct3[uint, uint, uint]']
+Time Consumption: 1.153350 S

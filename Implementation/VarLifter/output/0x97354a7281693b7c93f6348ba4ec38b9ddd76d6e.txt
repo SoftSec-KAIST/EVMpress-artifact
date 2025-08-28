@@ -1,0 +1,8 @@
+<0x6fdde03> ['string //slot(0x0)']
+<0x200d2ed2> struct{['(u)int256/bytes32 //slot(0x1)', 'bool //slot(0x2)']}
+<0x88d761f2> address //slot(0x1)
+<0x10639ea0>:['Using State(0x1)', 'storage(0x2)-write']
+<0x66d38203>:['Using State(0x1)', 'storage(0x1)-write', 'storage(0x2)-write']
+<0xa0f52da0>:['Using State(0x1)', 'constant variable (u)int/bytes32 0x839e0fb(m)']
+<0xd0e30db0>:['Using State(0x1)', 'local uint256 value=0x24']
+Time Consumption: 21.502365 S

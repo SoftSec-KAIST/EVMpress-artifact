@@ -1,0 +1,6 @@
+[submodule "Implementation/Gigahorse"]
+	path = Implementation/Gigahorse
+	url = https://github.com/nevillegrech/gigahorse-toolchain.git
+[submodule "Implementation/EVMpress"]
+	path = Implementation/EVMpress
+	url = https://github.com/SoftSec-KAIST/EVMpress.git

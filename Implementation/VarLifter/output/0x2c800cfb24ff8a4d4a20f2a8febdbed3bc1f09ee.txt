@@ -1,0 +1,8 @@
+<0x8ee7d0cb> bool //slot(0xc)
+<0xbc7f3b50> address //slot(0xc)
+<0xbe1d1d32> address //slot(0xd)
+<0x8dfe8b2d>:['Using State(0xd)', 'Using State(0xc)', 'local uint256 value=0x24', 'storage(0xc)-write', 'storage(0xd)-write', 'global variable: timestamp']
+<0x1dcef0bf>:['Using State(0xc)', 'local uint256 value=0x10', 'constant variable (u)int/bytes32 0xffffffffffffffffffffffffffffffffffffffff(m)', 'local struct2[uint, uint]']
+<0x26d1c068>:['Using State(0xd)', 'local uint256 value=0x24', 'local uint256 value=0x10', 'storage(0xd)-write', 'storage(0xc)-write', 'global variable: timestamp', 'local struct2[uint, uint]']
+<0x52def61d>:['Using State(0xc)', 'local uint256 value=0x24', 'storage(0xc)-write']
+Time Consumption: 7.035400 S
