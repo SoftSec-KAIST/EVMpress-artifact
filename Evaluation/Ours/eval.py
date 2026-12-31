@@ -263,11 +263,11 @@ def worker_for_func(contract_addr, out, res):
                         pred_ret_num = len(pred_ret)
                         if gt_param_num == pred_param_num:
                             inc_field(res['type'][kind]['arg'], 'tp', None)
-                            inc_field(res['var'][kind]['ret'], 'tp', None)
+                            inc_field(res['var'][kind]['arg'], 'tp', None)
                         else:
                             details = (gt_kind, gt_name, off, gt_param_num, pred_param_num)
                             inc_field(res['type'][kind]['arg'], 'fp', details)
-                            inc_field(res['var'][kind]['ret'], 'fp', details)
+                            inc_field(res['var'][kind]['arg'], 'fp', details)
                         if gt_ret_num == pred_ret_num:
                             inc_field(res['type'][kind]['ret'], 'tp', None)
                             inc_field(res['var'][kind]['ret'], 'tp', None)
